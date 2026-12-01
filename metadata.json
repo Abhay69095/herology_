@@ -1,0 +1,8 @@
+{
+  "name": "HOROLOGY",
+  "description": "HOROLOGY is a luxury watch maison crafting precision mechanical timepieces in timeless designs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

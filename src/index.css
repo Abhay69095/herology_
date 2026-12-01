@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy: #790B13;
+  --color-burgundy-dark: #5A070D;
+  --color-ivory: #FFF0DC;
+  --color-ivory-light: #FFF9F0;
+  --color-ivory-sand: #F5E8D5;
+  --color-charcoal: #1E1918;
+  --color-charcoal-muted: #5C524E;
+  --color-gold: #B5945B;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FFF9F0;
+    color: #1E1918;
+  }
+
+  html.lenis-smooth {
+    scroll-behavior: auto;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+@media (pointer: fine) {
+  html.has-luxury-cursor,
+  html.has-luxury-cursor a,
+  html.has-luxury-cursor button,
+  html.has-luxury-cursor select,
+  html.has-luxury-cursor [role="button"] {
+    cursor: none !important;
+  }
+  html.has-luxury-cursor input[type="text"],
+  html.has-luxury-cursor input[type="email"],
+  html.has-luxury-cursor input[type="tel"],
+  html.has-luxury-cursor textarea {
+    cursor: text !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Official Google Sign-In button styling */
+.gsi-material-button {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  background-color: #ffffff;
+  background-image: none;
+  border: 1px solid #d7ccc2;
+  border-radius: 2px;
+  box-sizing: border-box;
+  color: #1E1918;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  height: 44px;
+  letter-spacing: 0.25px;
+  outline: none;
+  overflow: hidden;
+  padding: 0 18px;
+  position: relative;
+  text-align: center;
+  transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
+  vertical-align: middle;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gsi-material-button:hover {
+  border-color: #790B13;
+  background-color: #FFF9F0;
+}
+
+.gsi-material-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.gsi-material-button .gsi-material-button-content-wrapper {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 100%;
+  justify-content: center;
+  gap: 10px;
+}
+
+.gsi-material-button .gsi-material-button-icon {
+  height: 18px;
+  width: 18px;
+  min-width: 18px;
+}
+
+.gsi-material-button .gsi-material-button-contents {
+  font-weight: 500;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
